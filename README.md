@@ -1,6 +1,13 @@
 # 4A-2A Studio for Max for Live
 ![4A-2A Max for Live Device](download.png)
 
+### Light Mode
+![Light Mode](Light%20%20Mode%20.png)
+
+### Dark Mode
+![Dark Mode](Dark%20Mode%20.png)
+
+
 A stereo audio effect with linked Peak Reduction controls, Comp and Limit modes, and Harmonic Drive. Select Wrecked White to see the PCB spark animation respond to the gain-reduction needle.
 
 ## Install and build
